@@ -27,7 +27,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a BS FinTech student who fell in love with the "why" behind the numbers — which led me straight into Python, data pipelines, and machine learning. Right now I'm working through the **IBM Data Science Professional Certificate** while building real projects alongside it, because I'd rather learn a concept and immediately break it in code than just read about it. My background in full-stack development means I don't just analyze data — I can build the app, API, or dashboard around it too.
+I'm a BS FinTech student who fell in love with the "why" behind the numbers which led me straight into Python, data pipelines, and machine learning. Right now I'm working through the **IBM Data Science Professional Certificate** while building real projects alongside it, because I'd rather learn a concept and immediately break it in code than just read about it. My background in full stack development means I don't just analyze data I can build the app, API, or dashboard around it too.
 
 <table>
 <tr>
