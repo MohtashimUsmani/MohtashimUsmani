@@ -118,7 +118,7 @@ fun_fact: >
       <br/><b>Python Project For<br/>Data Science</b>
     </td>
     <td align="center" width="180">
-      <a href="">
+      <a href="https://www.credly.com/badges/53c88324-167b-437a-9e45-56d3372f706b/public_url">
         <img src="badges/06-databases-and-sql-for-data-science.png" width="140"/>
       </a>
       <br/><b>DataBase & SQL<br/>For Data Science</b>
