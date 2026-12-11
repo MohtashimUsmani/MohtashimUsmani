@@ -15,7 +15,7 @@
 
 <a href="#-about-me">About</a> •
 <a href="#-tech-stack">Tech Stack</a> •
-<a href="#-ibm-data-science--badge-gallery">Badges</a> •
+<a href="#Badges Earned">Badges</a> •
 <a href="#-ibm-data-science-professional-certificate--progress">Progress</a> •
 <a href="#-featured-projects">Projects</a> •
 <a href="#-github-analytics">Stats</a> •
@@ -80,6 +80,8 @@ fun_fact: >
 </div>
 
 <br/>
+
+## 🏅 Badges Earned
 
 <div align="center">
 
